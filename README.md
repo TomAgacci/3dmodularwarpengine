@@ -1,26 +1,13 @@
-# Modular Warp 3D - Editable JavaScript Structure
+# Working Demo
 
-The code is intentionally split so gameplay can be edited without digging through one large HTML file.
+`working-dinosaur-explore.html` is the known-good standalone dinosaur first-person demo used as the movement reference for this repository.
 
-## Edit these first
-- `js/config.js` - speeds, sensitivity, steering, FOV, camera height
-- `js/modes/explore.js` - first-person dynamic-rail movement
-- `js/modes/race.js` - block/brick racing movement
-- `js/engine/world.js` - geometry, dinosaurs, obstacles, course
+It is intentionally self-contained and does not depend on the modular `js/` files. Use it to compare movement behavior while editing/refactoring the engine.
 
-## Engine files
-- `js/engine/renderer.js` - WebGL rendering
-- `js/engine/input.js` - keyboard/mouse pointer lock
-- `js/engine/math.js` - matrices/math
-
-## Start
-`python3 -m http.server 8080`
-
-Open `http://localhost:8080`.
-
-## Included known-good demo
-
-- `demo/working-dinosaur-explore.html` - standalone working first-person dinosaur demo with the mouse-turning dynamic rail behavior.
-- `demo/README.md` - demo controls and purpose.
-
-The standalone demo is kept separate from the modular engine so you always have a working behavioral reference while editing `js/modes/explore.js`.
+Controls:
+- Click to capture mouse
+- W/S forward/backward
+- A/D strafe
+- Mouse turns the movement track directly
+- Shift sprint
+- Esc releases pointer lock
